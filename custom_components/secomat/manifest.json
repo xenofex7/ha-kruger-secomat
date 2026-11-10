@@ -1,7 +1,8 @@
 {
   "domain": "secomat",
   "name": "Krüger secomat",
-  "codeowners": ["@xenofex7"],
+  "categories": ["climate.air_purifiers_humidifiers", "appliances_cleaning.laundry"],
+  "codeowners":["@xenofex7"],
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/xenofex7/ha-kruger-secomat",

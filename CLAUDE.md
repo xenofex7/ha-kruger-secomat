@@ -175,4 +175,4 @@ Error responses (observed):
 - **Validation**: `.github/workflows/validate.yml` runs the HACS action and hassfest on every push and daily; keep it green.
 - **HACS default store**: listed since 02.11.2026 via [hacs/default#12854](https://github.com/hacs/default/pull/12854). Users install it from the search, no custom repository needed. Since HA 2026.11 HACS is built into core as the Marketplace (Settings → Marketplace), which reads the same hacs/default catalog and `hacs.json`; standalone HACS only runs on 2026.10 and older.
 - **Keep the listing**: never rename, transfer, archive or delete the repo, and never delete releases (users can pin older versions).
-- **Manifest `categories`**: rejected by hassfest on stable HA 2026.10 (dev only). Re-add `["climate.air_purifiers_humidifiers", "appliances_cleaning.laundry"]` once a stable release accepts it; until then the HACS action warns about missing categories.
+- **Manifest `categories`**: `["climate.air_purifiers_humidifiers", "appliances_cleaning.laundry"]`, accepted by hassfest since stable HA 2026.11 (rejected on 2026.10). The catalog publishes them for the Marketplace.
