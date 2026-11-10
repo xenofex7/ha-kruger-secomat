@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/xenofex7/ha-kruger-secomat/tags"><img src="https://img.shields.io/github/v/tag/xenofex7/ha-kruger-secomat?sort=semver&label=version" alt="latest tag"></a>
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="license">
-  <img src="https://img.shields.io/badge/HACS-default-41bdf5" alt="HACS">
+  <img src="https://img.shields.io/badge/Marketplace-default-41bdf5" alt="Marketplace">
   <img src="https://img.shields.io/badge/Home%20Assistant-2024.x+-03a9f4?logo=home-assistant&logoColor=white" alt="Home Assistant">
   <img src="https://img.shields.io/github/last-commit/xenofex7/ha-kruger-secomat" alt="last commit">
   <img src="https://img.shields.io/github/commit-activity/y/xenofex7/ha-kruger-secomat" alt="commit activity">
@@ -48,11 +48,19 @@ Home Assistant custom integration for the Krüger secomat WiFi dehumidifier. Exp
 - Home Assistant 2024.x or newer
 - Krüger secomat WiFi dehumidifier
 - Claim token of the device, read via Bluetooth or from the app traffic (see [Obtaining the claim token](#obtaining-the-claim-token))
-- HACS (recommended for installation and updates)
+- Marketplace (built into Home Assistant 2026.11+) or HACS on older versions (recommended for installation and updates)
 
 ## Installation
 
-### HACS (recommended)
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=xenofex7&repository=ha-kruger-secomat&category=integration)
+
+### Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+1. Settings → Marketplace
+2. Search for "Krüger secomat" and install it
+3. No restart needed, continue with [Configuration](#configuration)
+
+### HACS (Home Assistant 2026.10 and older)
 
 1. Open HACS in Home Assistant
 2. Search for "Krüger secomat" and download it
@@ -67,12 +75,15 @@ After installation, see [Configuration](#configuration) to add the integration.
 
 ## Updating
 
+- Marketplace: install the update Home Assistant offers, then restart (a repair offers the restart button)
 - HACS: open HACS, update the integration, restart Home Assistant
 - Manual: replace the `custom_components/secomat/` directory with the new version and restart
 
 ## Configuration
 
 ### Add the integration
+
+[![Open your Home Assistant instance and start setting up the integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=secomat)
 
 1. Settings → Devices & Services → Add Integration
 2. Search for "Krüger secomat"
