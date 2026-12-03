@@ -1,0 +1,3 @@
+{
+  "extends": ["github>xenofex7/renovate-config:automerge"]
+}
